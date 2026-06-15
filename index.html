@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monark University - FGK Quiz Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>MONARK UNIVERSITY</h1>
+            <h2>Fundamental General Knowledge (FGK)</h2>
+            <p>Interactive MCQ Study Material</p>
+        </header>
+        
+        <div id="menu">
+            <h3>Select a Quiz Mode</h3>
+            <div class="menu-grid">
+                <button onclick="startQuiz('unit1')">Unit 1: History of Gujarat</button>
+                <button onclick="startQuiz('unit2')">Unit 2: Cultural Heritage</button>
+                <button onclick="startQuiz('unit3')">Unit 3: Constitution of India</button>
+                <button onclick="startQuiz('unit4')">Unit 4: Geography of Gujarat</button>
+                <button onclick="startQuiz('unit5')">Unit 5: Current Affairs & Reasoning</button>
+                <button onclick="startQuiz('mix')" class="mix-btn">💥 Mix Quiz (60 Random Qs)</button>
+            </div>
+        </div>
+
+        <div id="quiz-container" class="hidden">
+            <div id="quiz-info"></div>
+            <div id="question-box"></div>
+            <button id="submit-btn" onclick="finishQuiz()">Finish & Submit Quiz</button>
+        </div>
+
+        <div id="result-container" class="hidden">
+            <h2>Quiz Performance Report</h2>
+            <div id="score-board"></div>
+            <div id="wrong-answers-wrapper">
+                <div id="wrong-answers"></div>
+            </div>
+            <button onclick="location.reload()" class="home-btn">🏠 Go Back to Home</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
